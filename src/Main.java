@@ -1,15 +1,35 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+    static void changeFamilyState(User user) {
+//        user.familyState = false;
+    }
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+    enum Color {
+        WHITE("ааа"),
+        RED("аааа");
+
+        public String rus;
+
+        Color(String rus) {
+            this.rus = rus;
         }
+    }
+
+    public static void main(String[] args) {
+        User misha = new User(18, "Misha", true, 75, 180, true);
+
+        misha.introduce();
+
+//        misha.setAge(-100);
+        System.out.println(misha.getAge());
+
+        changeFamilyState(misha);
+
+        misha.introduce();
+
+        User alex = new User(25, "Саша", true, 55, 160, false);
+
+        alex.introduce();
     }
 }
